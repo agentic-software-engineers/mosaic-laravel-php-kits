@@ -25,7 +25,7 @@
   <img src="https://cdn.simpleicons.org/vite" alt="Vite+" title="Vite+" height="48">
 </p>
 
-The React starter kits for [Mosaic](https://github.com/Zomt3c/mosaic-laravel), based on Laravel's official starter kits. Every Mosaic project starts from one of them, so its steps and checks find the same app in every project.
+The React starter kits for [Mosaic](https://github.com/agentic-software-engineers/mosaic), based on Laravel's official starter kits. Every Mosaic project starts from one of them, so its steps and checks find the same app in every project.
 
 ## Kits
 
