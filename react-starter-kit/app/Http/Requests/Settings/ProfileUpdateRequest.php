@@ -14,12 +14,15 @@ class ProfileUpdateRequest extends FormRequest
     use ProfileValidationRules;
 
     /**
-     * Prepare the data for validation.
+     * Prepare the data for validation. Broken UTF-8 stays as it is, so the
+     * validation names it instead of the lowercasing replacing its bytes.
      */
     protected function prepareForValidation(): void
     {
-        if (config('fortify.lowercase_usernames') && is_string($this->input('email'))) {
-            $this->merge(['email' => Str::lower($this->input('email'))]);
+        $email = $this->input('email');
+
+        if (config('fortify.lowercase_usernames') && is_string($email) && mb_check_encoding($email, 'UTF-8')) {
+            $this->merge(['email' => Str::lower($email)]);
         }
     }
 
