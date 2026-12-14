@@ -34,16 +34,6 @@ The React starter kits for [Mosaic](https://github.com/Zomt3c/mosaic-laravel), b
 | **`react-starter-kit`** | Login, dashboard and settings | [laravel/react-starter-kit](https://github.com/laravel/react-starter-kit) | `360a762f27bee98798557de16e1c1e78eed61116` |
 | **`react-starter-kit-blank`** | No login, only a welcome page | [laravel/blank-react-starter-kit](https://github.com/laravel/blank-react-starter-kit) | `804562bb06cbfa68f459e4916ab81ad4fbf0a835` |
 
-## Thanks
-
-These kits stand on work that others share for free:
-
-| Project | What it gives | License |
-|---|---|---|
-| [Laravel](https://laravel.com) | The starter kits these are based on, at the commits above | MIT |
-| [shadcn/ui](https://ui.shadcn.com) | The UI components | MIT |
-| [Laravel Lang](https://laravel-lang.com) | The translation files in `lang/` | MIT |
-
 ## License
 
 These kits are open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
