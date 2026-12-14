@@ -1,12 +1,12 @@
 name: Update dependencies
 
-# Opens the dependency pull requests, daily and on demand.
+# Opens and merges the dependency pull requests, hourly and on demand.
 # A project is created from one kit folder, so none of this reaches a project.
 on:
   schedule:
-    # 16:23 UTC, which is 17:23 in Berlin in winter. Not on the hour,
-    # because GitHub drops scheduled runs when the hour is busy.
-    - cron: "23 16 * * *"
+    # Every hour, so each run merges a passing update and the next ones follow within hours, at
+    # minute 41, away from the full hour, when scheduled runs are delayed or dropped.
+    - cron: "41 * * * *"
   workflow_dispatch:
     inputs:
       logLevel:
