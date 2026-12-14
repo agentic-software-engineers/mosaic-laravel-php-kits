@@ -31,8 +31,8 @@ The React starter kits for [Mosaic](https://github.com/agentic-software-engineer
 
 | Kit | What it brings | Based on | Laravel commit |
 |---|---|---|---|
-| **`react-starter-kit`** | Login, dashboard and settings | [laravel/react-starter-kit](https://github.com/laravel/react-starter-kit) | `360a762f27bee98798557de16e1c1e78eed61116` |
-| **`react-starter-kit-blank`** | No login, only a welcome page | [laravel/blank-react-starter-kit](https://github.com/laravel/blank-react-starter-kit) | `804562bb06cbfa68f459e4916ab81ad4fbf0a835` |
+| **`react-starter-kit`** | Login, dashboard and settings | [laravel/react-starter-kit](https://github.com/laravel/react-starter-kit) | `528c23be248f19a316048a1f8fbe3f74d6c73807` |
+| **`react-starter-kit-blank`** | No login, only a welcome page | [laravel/blank-react-starter-kit](https://github.com/laravel/blank-react-starter-kit) | `f926c8fe9bbf7167b9f19ea9d36378fbb25e602e` |
 
 ## License
 
