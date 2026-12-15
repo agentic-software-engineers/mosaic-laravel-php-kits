@@ -28,14 +28,6 @@
   "ignorePaths": ["react-starter-kit/**", "react-starter-kit-blank/**"],
   "customManagers": [
     {
-      "description": "Node, pinned in the workflows that run Node tools.",
-      "customType": "regex",
-      "managerFilePatterns": ["/^\\.github/workflows/.+\\.yaml$/"],
-      "matchStrings": ["node-version: (?<currentValue>\\S+)"],
-      "depNameTemplate": "node",
-      "datasourceTemplate": "node-version"
-    },
-    {
       "description": "release-please's config schema, at the release the action brings along.",
       "customType": "regex",
       "managerFilePatterns": ["/^\\.github/release-please/config\\.json$/"],
