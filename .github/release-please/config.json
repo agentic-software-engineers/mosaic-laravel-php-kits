@@ -1,9 +1,8 @@
 {
   "$schema": "https://raw.githubusercontent.com/googleapis/release-please/v17.12.0/schemas/config.json",
   "release-type": "simple",
-  "bootstrap-sha": "b0d412ecdc32e8831070061a7e3805906e413bdf",
-  "include-v-in-tag": false,
-  "include-v-in-release-name": false,
+  "include-v-in-tag": true,
+  "include-v-in-release-name": true,
   "include-component-in-tag": false,
   "label": "bot:release",
   "release-label": "bot:released",
