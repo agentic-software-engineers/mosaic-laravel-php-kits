@@ -8,10 +8,8 @@
   ],
   "labels": ["bot:dependencies"],
   "semanticCommits": "enabled",
-  "semanticCommitType": "ci",
   "semanticCommitScope": "deps",
   "separateMinorPatch": true,
-  "pinDigests": true,
   "prConcurrentLimit": 0,
   "prHourlyLimit": 0,
   "minimumReleaseAge": "3 days",
@@ -38,6 +36,16 @@
   ],
   "packageRules": [
     {
+      "description": "Container images are pinned to a digest, other releases have none to pin.",
+      "matchDatasources": ["docker"],
+      "pinDigests": true
+    },
+    {
+      "description": "Updates under .github/ are ci commits.",
+      "matchFileNames": [".github/**"],
+      "semanticCommitType": "ci"
+    },
+    {
       "description": "Updates under .github/ merge automatically once the checks are green.",
       "matchFileNames": [".github/**"],
       "automerge": true
@@ -56,6 +64,17 @@
       "description": "Major updates get the label breaking and never merge automatically.",
       "matchUpdateTypes": ["major"],
       "addLabels": ["breaking"],
+      "automerge": false
+    },
+    {
+      "description": "Updates of Renovate's own image never merge automatically.",
+      "matchPackageNames": ["ghcr.io/renovatebot/renovate"],
+      "automerge": false
+    },
+    {
+      "description": "Digest updates under .github/ never merge automatically.",
+      "matchFileNames": [".github/**"],
+      "matchUpdateTypes": ["digest"],
       "automerge": false
     },
     {
