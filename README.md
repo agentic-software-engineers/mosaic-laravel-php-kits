@@ -34,6 +34,10 @@ The React starter kits for [Mosaic](https://github.com/agentic-software-engineer
 | **`react-starter-kit`** | Login, dashboard and settings | [laravel/react-starter-kit](https://github.com/laravel/react-starter-kit) | `528c23be248f19a316048a1f8fbe3f74d6c73807` |
 | **`react-starter-kit-blank`** | No login, only a welcome page | [laravel/blank-react-starter-kit](https://github.com/laravel/blank-react-starter-kit) | `f926c8fe9bbf7167b9f19ea9d36378fbb25e602e` |
 
+## Prototypes
+
+Claude builds a prototype quickly, but does not know on its own which stack, tests and checks turn it into an app. [PROTOTYPING.md](PROTOTYPING.md) tells it: point Claude to that page, in a project on the web or in Claude Code, and it starts from one of these kits.
+
 ## License
 
 These kits are open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
