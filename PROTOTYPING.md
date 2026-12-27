@@ -24,9 +24,11 @@ Both are Laravel with React, Inertia, TypeScript, Tailwind CSS and shadcn/ui. Th
 
 ```sh
 KIT=react-starter-kit
-KIT_VERSION=v13.1.3 # x-release-please-version
+KITS=https://github.com/agentic-software-engineers/mosaic-laravel-php-kits.git
+# the newest release
+KIT_VERSION=$(git ls-remote --tags --refs --sort=-v:refname "$KITS" 'v*' | head -1 | cut -d/ -f3)
 
-git clone --depth 1 --branch "$KIT_VERSION" https://github.com/agentic-software-engineers/mosaic-laravel-php-kits.git /tmp/kits
+git clone --depth 1 --branch "$KIT_VERSION" "$KITS" /tmp/kits
 mkdir my-app && cp -a "/tmp/kits/$KIT/." my-app/ && cd my-app
 cp .env.example .env
 ```
